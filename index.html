@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aloj Thapa – Data Science Student</title>
+<meta name="description" content="CV of Aloj Thapa, Bachelor of Data Science student at The British International College, seeking an internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top" aria-label="Aloj Thapa, top of page">AT</a>
+  <nav id="nav" aria-label="Sections"></nav>
+  <button id="theme" class="ghost" type="button" aria-label="Switch colour theme">Theme</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="role" id="role"></p>
+      <h1 id="name"></h1>
+      <p id="objective" class="lead"></p>
+      <p class="actions" id="actions"></p>
+    </div>
+    <figure class="plot">
+      <canvas id="plot" width="640" height="440" role="img" aria-label="Scatter plot where a regression line is fitted to the points step by step"></canvas>
+      <figcaption>
+        <span id="fit-readout">Fitting line…</span>
+        <button id="refit" class="ghost" type="button">New data</button>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="education"><h2>Education</h2><div id="education-list"></div></section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <div class="tabs" id="skill-tabs" role="tablist" aria-label="Skill category"></div>
+    <ul class="skills" id="skill-list"></ul>
+  </section>
+
+  <section id="activities"><h2>Activities</h2><ul class="plain" id="activity-list"></ul></section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <dl id="contact-list"></dl>
+  </section>
+</main>
+
+<footer><span id="year"></span> Aloj Thapa</footer>
+<script src="script.js"></script>
+</body>
+</html>
